@@ -1,0 +1,42 @@
+[
+  {
+    "id": "scp-002",
+    "title": "SCP-002 - The Living Room",
+    "objectClass": "Euclid",
+    "containment": "SCP-002 must remain connected to a suitable power supply at all times. A minimum of two armed personnel must be present when staff enter SCP-002.",
+    "description": "SCP-002 appears as a tumor-like growth of iron, stone, and other materials. The interior resembles a small furnished apartment. Furnishings appear to be made from biological matter matching human DNA.",
+    "images": ["images/scp-2.jpeg"]
+  },
+  {
+    "id": "scp-003",
+    "title": "SCP-003 - Biological Motherboard",
+    "objectClass": "Euclid",
+    "containment": "SCP-003-1 and SCP-003-2 are kept at Site-15. Both components must be in cooled, sealed storage. SCP-003-2 may only be placed on SCP-003-1 under controlled circumstances.",
+    "description": "SCP-003-1 is a complex computer-like substrate made of organic materials. SCP-003-2 resembles a stone tablet with runes. When in contact, SCP-003-2 causes growth of SCP-003-1 and attempts to integrate surrounding material.",
+    "images": ["images/scp-3.jpeg"]
+  },
+  {
+    "id": "scp-004",
+    "title": "SCP-004 - The 12 Rusty Keys and the Door",
+    "objectClass": "Euclid",
+    "containment": "The door and keys are kept secured at Site-62. Testing requires Level 4 authorization. Unauthorized use of the keys is strictly forbidden.",
+    "description": "SCP-004 consists of an old wooden door and twelve iron keys. Only one key opens the door safely. Incorrect keys result in severe injury or death. The correct key opens a spatial anomaly leading to unexplored areas.",
+    "images": ["images/scp-4.jpeg"]
+  },
+  {
+    "id": "scp-005",
+    "title": "SCP-005 - The Skeleton Key",
+    "objectClass": "Safe",
+    "containment": "SCP-005 is stored in a secure locker at Site-19. Testing must be approved by Level 3 staff.",
+    "description": "SCP-005 is a simple key of unknown origin. It can open any lock regardless of complexity or technology, including mechanical, electronic, and biometric locking systems.",
+    "images": ["images/SCP-005.jpg"]
+  },
+  {
+    "id": "scp-006",
+    "title": "SCP-006 - Fountain of Youth",
+    "objectClass": "Safe",
+    "containment": "SCP-006 is under constant armed guard. Access requires O5 authorization. Water samples must be stored in specialized containers.",
+    "description": "SCP-006 is a small spring that produces clear liquid with extraordinary properties. Ingesting the liquid causes cellular regeneration, improved organ function, and effectively halts aging.",
+    "images": ["images/scp-6.jpeg"]
+  }
+]

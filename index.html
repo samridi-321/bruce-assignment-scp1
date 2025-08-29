@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SCP Catalogue</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>SCP Catalogue</h1>
+    <input id="searchBox" type="text" placeholder="Search SCP...">
+  </header>
+
+  <main id="catalogue"></main>
+
+  <!-- Modal for details -->
+  <div id="detailModal" class="modal hidden">
+    <div class="modal-content">
+      <span id="closeBtn">&times;</span>
+      <h2 id="scpTitle"></h2>
+      <p><strong>Object Class:</strong> <span id="scpClass"></span></p>
+      <h3>Containment Procedures</h3>
+      <p id="scpContainment"></p>
+      <h3>Description</h3>
+      <p id="scpDescription"></p>
+      <div id="scpImages"></div>
+      <button id="backBtn" class="btn">Back to Catalogue</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
